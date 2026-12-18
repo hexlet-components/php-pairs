@@ -1,6 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=php-pairs">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # php-pairs
 
-[![github action status](https://github.com/hexlet-components/php-pairs/workflows/PHP%20CI/badge.svg)](https://github.com/hexlet-components/php-pairs/actions)
+[![CI](https://github.com/hexlet-components/php-pairs/actions/workflows/phpci.yaml/badge.svg)](https://github.com/hexlet-components/php-pairs/actions/workflows/phpci.yaml)
+[![Check](https://github.com/hexlet-components/php-pairs/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/php-pairs/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=php-pairs), образовательного проекта.
 
 Functions for working with Pairs.
 
@@ -19,9 +33,3 @@ $one = car($pair); // $one = 1;
 $two = cdr($pair); // $two = 2;
 $str = toString($pair); // '(1, 2)'
 ```
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=php-pairs)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=php-pairs).
